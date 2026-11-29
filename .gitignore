@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Databases & test artifacts
+*.db
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
